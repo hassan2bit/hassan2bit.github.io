@@ -32,7 +32,7 @@ endobj
 endobj
 6 0 obj
 <<
-/Author (Hassan Sanni) /CreationDate (D:20261223142523+01'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261223142523+01'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+/Author (Hassan Sanni) /CreationDate (D:20261229152929+00'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261229152929+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
   /Subject (\(unspecified\)) /Title (Hassan Sanni - Backend Engineer) /Trapped /False
 >>
 endobj
@@ -43,7 +43,7 @@ endobj
 endobj
 8 0 obj
 <<
-/Length 5642
+/Length 6159
 >>
 stream
 1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
@@ -169,53 +169,59 @@ BT 1 0 0 1 0 3 Tm /F2 10 Tf 13 TL (EXPERIENCE) Tj T* ET
 Q
 Q
 q
-1 0 0 1 51.35433 377.0047 cm
+1 0 0 1 51.35433 364.6047 cm
 q
-BT 1 0 0 1 0 3.1 Tm 12.4 TL /F2 9.3 Tf .101961 .113725 .101961 rg (Software Directorate, KWASU) Tj /F1 9.3 Tf ( \227 member, working to improve tech culture in the Computer Science department.) Tj T* ET
+BT 1 0 0 1 0 15.5 Tm 12.4 TL /F2 9.3 Tf .101961 .113725 .101961 rg (Technical Officer, Office of the Software Director \227 NACOS KWASU.) Tj /F1 9.3 Tf ( Build and maintain software for the) Tj T* (association, including a live tech resources directory for computing students \(334 resources across 30 domains\).) Tj T* ET
 Q
 Q
 q
-1 0 0 1 51.35433 363.6047 cm
+1 0 0 1 51.35433 326.4047 cm
+q
+BT 1 0 0 1 0 27.9 Tm 12.4 TL /F2 9.3 Tf .101961 .113725 .101961 rg (Co-Coordinator, Bond Hackathon \227 KWASU Tech Festival 2027) Tj /F1 9.3 Tf ( \(Malete Tech Forum, appointed Dec 2026\).) Tj T* (Support hackathon planning and execution: participant support, volunteers and session flow, technical/logistics support,) Tj T* (and progress reporting.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 313.0047 cm
 q
 BT 1 0 0 1 0 3.1 Tm 12.4 TL /F2 9.3 Tf .101961 .113725 .101961 rg (Computer Teacher, Imbash) Tj /F1 9.3 Tf ( \227 2024\2262025.) Tj T* ET
 Q
 Q
 q
-1 0 0 1 51.35433 341.6047 cm
+1 0 0 1 51.35433 291.0047 cm
 q
 .180392 .490196 .27451 rg
 BT 1 0 0 1 0 3 Tm /F2 10 Tf 13 TL (EDUCATION) Tj T* ET
 Q
 Q
 q
-1 0 0 1 51.35433 326.0047 cm
+1 0 0 1 51.35433 275.4047 cm
 q
 BT 1 0 0 1 0 3.3 Tm 12.6 TL /F2 9.3 Tf .101961 .113725 .101961 rg (B.Sc. Computer Science, Kwara State University \(KWASU\)) Tj /F1 9.3 Tf ( \227 200 level, CGPA 4.7/5.0 \(first class\).) Tj T* ET
 Q
 Q
 q
-1 0 0 1 51.35433 304.0047 cm
+1 0 0 1 51.35433 253.4047 cm
 q
 .180392 .490196 .27451 rg
 BT 1 0 0 1 0 3 Tm /F2 10 Tf 13 TL (SKILLS) Tj T* ET
 Q
 Q
 q
-1 0 0 1 51.35433 275.8047 cm
+1 0 0 1 51.35433 225.2047 cm
 q
 .101961 .113725 .101961 rg
 BT 1 0 0 1 0 15.9 Tm /F1 9.3 Tf 12.6 TL (Node.js \267 Express \267 TypeScript \267 JavaScript \267 Go \(building\) \267 MongoDB \267 Prisma/SQLite \267 REST APIs \267 JWT auth \267) Tj T* (Git/GitHub \267 React) Tj T* ET
 Q
 Q
 q
-1 0 0 1 51.35433 253.8047 cm
+1 0 0 1 51.35433 203.2047 cm
 q
 .180392 .490196 .27451 rg
 BT 1 0 0 1 0 3 Tm /F2 10 Tf 13 TL (INTERESTS) Tj T* ET
 Q
 Q
 q
-1 0 0 1 51.35433 238.2047 cm
+1 0 0 1 51.35433 187.6047 cm
 q
 .101961 .113725 .101961 rg
 BT 1 0 0 1 0 3.3 Tm /F1 9.3 Tf 12.6 TL (Chess \(1600+ Elo\), building in public, backend systems and compilers.) Tj T* ET
@@ -238,7 +244,7 @@ xref
 trailer
 <<
 /ID 
-[<0f7e00f0e0b1599c54d215038974d389><0f7e00f0e0b1599c54d215038974d389>]
+[<e82a96dcf648fdca4124b3ffae2c1c7e><e82a96dcf648fdca4124b3ffae2c1c7e>]
 % ReportLab generated PDF document -- digest (opensource)
 
 /Info 6 0 R
@@ -246,5 +252,5 @@ trailer
 /Size 9
 >>
 startxref
-6641
+7158
 %%EOF
